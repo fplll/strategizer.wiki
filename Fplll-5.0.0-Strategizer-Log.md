@@ -1,4 +1,4 @@
-The following log contains the output of strategizer run (revision [5c0c210](https://github.com/fplll/strategizer/commit/5c0c210ec4b20a4ae51971a07b0e15f2e64b1455)) which produced `default.json` as shipped with fplll 5.0.0
+The following log contains the output of strategizer run (revision [5c0c210](https://github.com/fplll/strategizer/commit/5c0c210ec4b20a4ae51971a07b0e15f2e64b1455)) which produced `default.json` as shipped with fplll 5.0.0. The strategizer was run on 16 `Intel(R) Xeon(R) CPU E5-2667 v2 @ 3.30GHz` cores (strombenzin)
 
 ```
 __main__: = block size:   3, samples: 512 =
